@@ -2,7 +2,7 @@
 
 ### The daily trivia dive where rarer answers sink deeper.
 
-Shrimpion is a browser-based trivia game inspired by the daily dive format of [Krillion](https://krillion.io/), rebuilt with original prompts, copy, artwork, scoring language, and interface styling. Every answer sends your shrimp buddy deeper into a themed world — the more unexpected the answer, the deeper the dive.
+Shrimpion is a browser-based trivia game inspired by the daily dive format of [Krillion](https://krillion.io/), rebuilt with original prompts, copy, artwork, scoring language, and interface styling. The curated pool focuses on familiar subjects from geography, nature, science, culture, food, history, and sports. Every answer sends your shrimp buddy deeper into a themed world — the more unexpected the answer, the deeper the dive.
 
 [**Play Shrimpion →**](https://gg-flipper.github.io/shrimpion/)
 
@@ -16,7 +16,7 @@ Shrimpion is a browser-based trivia game inspired by the daily dive format of [K
 - **Field guide** — browse your discovered answers and saved dive history.
 - **Dive buddies** — unlock and equip illustrated companions.
 - **Offline-first storage** — scores, settings, and progress stay in your browser.
-- **Optional live lookup** — Wikipedia and Wikidata can help verify niche answers; disable it in Settings whenever you want.
+- **Optional live lookup** — Wikipedia and Wikidata can verify submitted answers; disable it in Settings whenever you want.
 
 ## Run locally
 
